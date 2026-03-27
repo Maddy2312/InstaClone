@@ -2,20 +2,12 @@ import React from "react";
 import { FcGoogle } from "react-icons/fc";
 import { FaGithub } from "react-icons/fa";
 import { Link } from "react-router-dom";
+import AuthImg from "../components/AuthImg";
 
 const Login = () => {
   return (
-    <div className="w-screen h-screen bg-black flex">
-      <div className="w-full h-full px-18 py-8">
-        <div className="w-full h-full bg-green-200 rounded-3xl">
-          <img
-            className="h-full w-full object-cover"
-            src="https://images.unsplash.com/file-1770011325124-6406cef137e1image?w=416&dpr=2&auto=format&fit=crop&q=60"
-            alt=""
-          />
-        </div>
-      </div>
-
+    <div className="w-full h-full flex">
+        <AuthImg />
       <div className="w-full h-full text-white flex items-center justify-center">
         <form className="p-6 bg-black shadow-md rounded-xl">
           <div className="text-center my-4 mb-16">
@@ -69,13 +61,13 @@ const Login = () => {
 
           <p>
             Create a new account{" "}
-            <Link to="/" className="text-zinc-400 underline">
+            <Link to="/register" className="text-zinc-400 underline">
               Sign Up
             </Link>
           </p>
         </form>
       </div>
-    </div>
+      </div>
   );
 };
 
